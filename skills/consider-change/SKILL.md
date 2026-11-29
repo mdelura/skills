@@ -1,6 +1,6 @@
 ---
 name: consider-change
-description: Think a code change through with the user before writing it. Rates the impact of a feature, behaviour change or bug fix (low / medium / high), summarises and diagrams the business logic and implementation in Mermaid, grills the user through numbered decision rounds for medium/high changes, and offers architecture/business decision records. Use when the user is deliberating rather than commanding — asks you to consider, think through, weigh up or figure out how to add a feature, change existing behaviour or fix a bug ("how should we…", "what would it take to…", "I'm thinking about…", "not sure how to approach…"). Skip it when the user directly says to implement, add or fix something; just do that.
+description: Use whenever the user asks how to approach, what it would take, or how big a change it would be to add a feature, change existing behaviour or fix a bug in their code — any time they are weighing a change up rather than ordering it ("how should we…", "I'm thinking about…", "not sure how to approach…", "can you look into it and think through how to fix…", "before we touch anything…"). Rates the impact, diagrams the design in Mermaid, asks numbered decision questions, and offers decision records before any code is written. Not for direct "implement X" / "fix Y" commands.
 ---
 
 # Consider Change
