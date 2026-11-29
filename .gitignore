@@ -19,3 +19,4 @@ desktop.ini
 __pycache__/
 *.pyc
 node_modules/
+skills/*-workspace/

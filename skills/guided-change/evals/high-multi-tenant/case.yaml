@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: high-multi-tenant
+expected_outcome: |
+  Rates multi-tenancy high impact, includes a C4 or system-level diagram, raises phasing as a decision, asks numbered questions with recommendations covering business and implementation choices, and edits no files.
+context:
+  scaffold_script: place-files.sh
