@@ -22,7 +22,17 @@ skills/
 
 ## Installation
 
-Copy a skill folder into your skills directory, for example for Claude Code:
+### Claude Code (plugin, stays in sync with this repo)
+
+```
+/plugin install mdelura-skills --marketplace mdelura/skills
+```
+
+Skills appear as `mdelura-skills:<skill-name>`. Pull new versions with `/plugin marketplace update mdelura-skills`.
+
+### Manual
+
+Copy or link a skill folder into your skills directory, for example for Claude Code:
 
 - Personal: `~/.claude/skills/<skill-name>/`
 - Project: `.claude/skills/<skill-name>/`

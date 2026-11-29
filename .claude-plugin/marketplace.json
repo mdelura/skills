@@ -1,0 +1,11 @@
+{
+  "name": "mdelura-skills",
+  "owner": { "name": "Michał Delura" },
+  "plugins": [
+    {
+      "name": "mdelura-skills",
+      "source": "./",
+      "description": "Michał Delura's agent skills, e.g. consider-change"
+    }
+  ]
+}
