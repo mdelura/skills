@@ -18,7 +18,7 @@ skills/
 
 | Skill | Description |
 | ----- | ----------- |
-| _coming soon_ | |
+| [guided-change](skills/guided-change) | Design-first workflow for features, changes and bug fixes: impact rating, Mermaid summaries, numbered decision rounds, ADR/BDR offers. |
 
 ## Installation
 
