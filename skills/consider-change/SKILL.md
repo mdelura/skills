@@ -48,7 +48,7 @@ Number questions continuously across the whole session (round 2 starts where rou
 ```
 **Q3. Should drafts be stored server-side?** (pick one)
 Drafts currently live only in memory and vanish on reload.
-- **a) Server-side table** — survives devices and reloads; needs a migration and a cleanup job. ✅ recommended
+- **a) (✅ recommended) Server-side table** — survives devices and reloads; needs a migration and a cleanup job.
 - **b) Browser localStorage** — no backend work; lost when switching devices, ~5 MB cap.
 - **c) Both** — most resilient; two sources of truth to reconcile.
 
@@ -57,8 +57,8 @@ Drafts currently live only in memory and vanish on reload.
 ---
 
 **Q4. Which events should trigger an autosave?** (pick any)
-- **a) Every 30 s while typing** ✅
-- **b) On blur** ✅
+- **a) ✅ Every 30 s while typing**
+- **b) ✅ On blur**
 - **c) On every keystroke** — simplest, but heavy on the API.
 
 ➡️ **Yes** = a + b.
