@@ -18,7 +18,7 @@ skills/
 
 | Skill | Description |
 | ----- | ----------- |
-| _coming soon_ | |
+| [consider-change](skills/consider-change) | Design-first workflow for features, changes and bug fixes: impact rating, Mermaid summaries, numbered decision rounds, ADR/BDR offers. |
 
 ## Installation
 

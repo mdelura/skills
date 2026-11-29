@@ -1,0 +1,8 @@
+{
+  "name": "corner-shop-api",
+  "version": "1.3.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "test": "node --test test/" },
+  "dependencies": { "express": "^4.19.2", "better-sqlite3": "^11.1.2", "jsonwebtoken": "^9.0.2" }
+}

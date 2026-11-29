@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: medium-coupon-codes
+expected_outcome: |
+  Rates coupon codes medium impact with a scored table, summarises business logic and implementation with Mermaid diagrams, asks a first round of numbered questions with options and 'Yes =' recommendations, and edits no files.
+context:
+  scaffold_script: place-files.sh
