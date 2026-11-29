@@ -1,9 +1,9 @@
 ---
-name: guided-change
+name: consider-change
 description: Think a code change through with the user before writing it. Rates the impact of a feature, behaviour change or bug fix (low / medium / high), summarises and diagrams the business logic and implementation in Mermaid, grills the user through numbered decision rounds for medium/high changes, and offers architecture/business decision records. Use when the user is deliberating rather than commanding — asks you to consider, think through, weigh up or figure out how to add a feature, change existing behaviour or fix a bug ("how should we…", "what would it take to…", "I'm thinking about…", "not sure how to approach…"). Skip it when the user directly says to implement, add or fix something; just do that.
 ---
 
-# Guided Change
+# Consider Change
 
 Turn a change request into an agreed design before touching code. The user stays in charge of every *decision*; you do all the *legwork* (reading code, tracing flows, finding facts) so their attention goes only to choices that are genuinely theirs.
 
@@ -35,7 +35,9 @@ Tell the user it is low impact and why, then give the **design summary** (sectio
 
 Start with the design summary of what you already know (business logic and implementation, with diagrams), clearly marking what is still open. Then interview the user.
 
-Map the open decisions as a **design tree**: every decision branches into the decisions that hang off it (choosing "store drafts server-side" opens "how long are drafts kept?"; choosing local storage does not). Work it in **rounds**. The **frontier** is every decision whose prerequisites are already settled — the questions you can ask *now* without guessing at answers you haven't heard. Ask the whole frontier in one round, then wait. A question whose answer depends on another question still open in this round belongs to a later round.
+Map the open decisions as a **design tree**: every decision branches into the decisions that hang off it (choosing "store drafts server-side" opens "how long are drafts kept?"; choosing local storage does not). Work it in **rounds**. The **frontier** is every decision whose prerequisites are already settled — the questions you can ask *now* without guessing at answers you haven't heard. Ask the frontier in one round, then wait. A question whose answer depends on another question still open in this round belongs to a later round.
+
+Keep a round to about **six questions** so each one gets real thought rather than a skim-and-yes. When the frontier is bigger, ask first the questions that unblock the most downstream decisions (usually business rules before implementation details, and the big structural forks before small conventions). Hold the rest for the next round, and say at the end of the round how many are waiting and what they cover.
 
 Cover both layers: business decisions (rules, edge cases, who sees what, what happens on failure, what's out of scope) and implementation decisions (where the code lives, data shape, migration strategy, API shape, rollout, testing). Business decisions usually come first because implementation hangs off them.
 
@@ -72,7 +74,7 @@ After each answer: record the settled decisions, recompute the frontier (settled
 
 The number of rounds follows the tree, not a quota: a medium change might settle in one or two rounds, a high one may take several. The interview is done when the frontier is empty — every branch visited, nothing silently assumed.
 
-For high-impact changes also consider whether to split the work into independently shippable phases, and put that to the user as a decision.
+For high-impact changes, ask about **phasing** in the first round: whether to ship the work in independently shippable phases, with your proposed split. Phasing sits near the root of the tree — it decides which questions must be settled now and which can wait for a later phase — so it can't wait until the big choices are made. Refine the phase boundaries later as answers come in.
 
 ## 4. Final design summary
 
