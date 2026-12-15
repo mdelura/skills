@@ -19,6 +19,7 @@ skills/
 | Skill | Description |
 | ----- | ----------- |
 | [consider-change](skills/consider-change) | Design-first workflow for features, changes and bug fixes: impact rating, Mermaid summaries, numbered decision rounds, ADR/BDR offers. |
+| [consider-change-council](skills/consider-change-council) | Runs consider-change through parallel delegates (Claude Opus, Gemini Neon, optionally GPT Astra) via GitHub Copilot and merges them into one hybrid design. |
 
 ## Installation
 
